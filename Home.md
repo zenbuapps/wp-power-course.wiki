@@ -1,1 +1,5 @@
-Welcome to the wp-power-course wiki!
+## 主要流程
+
+### 購買完畢，自動開通課程
+
+### 手動開通課程
